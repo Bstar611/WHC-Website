@@ -124,7 +124,7 @@
                     <!-- ============================================================ -->
                     <div class="glass-card" style="text-align:center;">
                         <h3>🔑 Promote User</h3>
-                        <p style="font-size:0.85rem;">Since admin access can never come from signup itself, use this to grant another existing account admin or teacher access directly. They must have already signed up.</p>
+                        <p style="font-size:0.85rem;"></p>
                         <input type="email" id="promoteUserEmail" placeholder="Their email" style="width:100%; margin-top:0.5rem; margin-bottom:0.5rem; padding:0.5rem;">
                         <select id="promoteUserRole" style="width:100%; margin-bottom:0.5rem; padding:0.5rem;">
                             <option value="admin">Administrator</option>
@@ -141,7 +141,7 @@
                     <!-- ============================================================ -->
                     <div class="glass-card" style="text-align:center; grid-column: span 2;">
                         <h3>🎓 Promote / Graduate Students</h3>
-                        <p>Move an entire class up (e.g. JSS1 → JSS2) or graduate a final-year class. Past report cards stay exactly as they were, regardless of a student's current class.</p>
+                        <p></p>
                         <div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; margin-top:1rem; align-items:flex-end;">
                             <div>
                                 <label style="font-weight:600; font-size:0.9rem; display:block; margin-bottom:0.3rem;">From Class</label>
@@ -165,7 +165,7 @@
                     <!-- ============================================================ -->
                     <div class="glass-card" style="text-align:center; grid-column: span 2;">
                         <h3>🗓️ Manage Academic Years & Terms</h3>
-                        <p>Terms live inside a Year (e.g. 2026 contains First, Second, Third Term). Control which term is active — teachers can only enter scores for the active one.</p>
+                        <p></p>
                         <button onclick="showAddYearForm()" class="btn-primary" style="margin-top:1rem; border:none; cursor:pointer;">+ Add Academic Year</button>
                         <div id="yearFormContainer" style="margin-top:1rem; display:none; max-width:400px; margin-left:auto; margin-right:auto;">
                             <input type="text" id="yearName" placeholder="e.g. 2027" style="width:100%; margin-bottom:0.5rem; padding:0.5rem;">
@@ -187,7 +187,7 @@
                     <!-- ============================================================ -->
                     <div class="glass-card" style="text-align:center; grid-column: span 2;">
                         <h3>✅ Weekly Test Schedule</h3>
-                        <p>Approve which subjects are actually being tested in a class for a given week. Teachers can only enter scores for subjects you've approved here — this is a hard requirement, not just a suggestion.</p>
+                        <p></p>
                         <div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; margin-top:1rem; align-items:flex-end;">
                             <div>
                                 <label style="font-weight:600; font-size:0.9rem; display:block; margin-bottom:0.3rem;">Class</label>
@@ -209,7 +209,7 @@
                     <!-- ============================================================ -->
                     <div class="glass-card" style="text-align:center; grid-column: span 2;">
                         <h3>📝 Subject Enrollment</h3>
-                        <p>Mark which specific students offer a subject &mdash; useful when not everyone in a department takes every subject (e.g. two Science students, but only one offers Further Maths). Leave a subject alone and it stays open to everyone in its department, as before.</p>
+                        <p></p>
                         <div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; margin-top:1rem; align-items:flex-end;">
                             <div>
                                 <label style="font-weight:600; font-size:0.9rem; display:block; margin-bottom:0.3rem;">Class</label>
@@ -231,8 +231,8 @@
                     <!-- TEST GRADE CHANGES (week-over-week) -->
                     <!-- ============================================================ -->
                     <div class="glass-card" style="text-align:center; grid-column: span 2;">
-                        <h3>📊 Test Grade Changes (Week-over-Week)</h3>
-                        <p>Downloads a printable sheet showing which students moved up or down a Test Grade band between last week and the week you pick below (e.g. Mover &rarr; Booster = improved).</p>
+                        <h3>📊 Test Grade Changes</h3>
+                        <p></p>
                         <div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; margin-top:1rem; align-items:flex-end;">
                             <div>
                                 <label style="font-weight:600; font-size:0.9rem; display:block; margin-bottom:0.3rem;">Term</label>
@@ -267,7 +267,7 @@
                     <!-- ============================================================ -->
                     <div class="glass-card" style="text-align:center; grid-column: span 2;">
                         <h3>🗓️ Manage Timetable</h3>
-                        <p>Set weekly class schedules — students see their own class's timetable automatically.</p>
+                        <p></p>
                         <select id="timetableClassSelect" onchange="loadTimetableForClass(this.value)" style="padding:0.5rem; border-radius:8px; border:1px solid #ccc; min-width:200px; margin-top:0.5rem;">
                             <option value="">Select a class...</option>
                         </select>
@@ -412,7 +412,7 @@
                     <!-- ============================================================ -->
                     <div class="glass-card" style="text-align:center; grid-column: span 2;">
                         <h3>📥 Download Reports</h3>
-                        <p>Download student results and reports for all students, self-signed-up or added by admin — or narrow it to one class or one student below.</p>
+                        <p></p>
 
                         <div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; margin: 1rem 0;">
                             <div>
@@ -489,7 +489,7 @@
                     <!-- ============================================================ -->
                     <div class="glass-card" style="text-align:center; grid-column: span 2;">
                         <h3>🏅 Weekly Certificates (Top 5)</h3>
-                        <p>Generates a Certificate of Achievement for each of the Top 5 JSS students and Top 5 SSS students for the selected week. Downloads as a ZIP file containing one PDF per student.</p>
+                        <p></p>
                         <div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; margin-top:1rem; align-items:flex-end;">
                             <div>
                                 <label style="font-weight:600; font-size:0.9rem; display:block; margin-bottom:0.3rem;">Term</label>
@@ -516,7 +516,7 @@
                     <!-- ============================================================ -->
                     <div class="glass-card" style="text-align:center; grid-column: span 2;">
                         <h3>🔍 Missing Scores Check</h3>
-                        <p>Pick a class, week, and term to see exactly which students are missing a score for any approved subject that week — so you can follow up with the teacher before results get published.</p>
+                        <p></p>
                         <div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; margin-top:1rem; align-items:flex-end;">
                             <div>
                                 <label style="font-weight:600; font-size:0.9rem; display:block; margin-bottom:0.3rem;">Class</label>
@@ -550,7 +550,7 @@
                     <!-- ============================================================ -->
                     <div class="glass-card" style="text-align:center; grid-column: span 2;">
                         <h3>🏆 Best Graduating Students</h3>
-                        <p>Ranks students by their average score across every term recorded — useful for identifying the overall best academic performer(s) when a class graduates.</p>
+                        <p></p>
                         <div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; margin-top:1rem; align-items:flex-end;">
                             <div>
                                 <label style="font-weight:600; font-size:0.9rem; display:block; margin-bottom:0.3rem;">Class (optional)</label>
@@ -570,7 +570,7 @@
                     <!-- ============================================================ -->
                     <div class="glass-card" style="text-align:center; grid-column: span 2;">
                         <h3>📧 Send Weekly Results to Parents</h3>
-                        <p>Sends results to parents who are properly linked to a student via "Link Parent to Child" — or narrow it to one class or one student below.</p>
+                        <p></p>
                         <div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; margin-top:1rem;">
                             <div>
                                 <label style="font-weight:600; font-size:0.9rem; display:block; margin-bottom:0.3rem;">Term</label>
@@ -611,7 +611,7 @@
                     <!-- ============================================================ -->
                     <div class="glass-card" style="text-align:center; grid-column: span 2;">
                         <h3>📧 Send Results to Students</h3>
-                        <p>Sends straight to the student's own email — no parent link required. Works for any student with an email on file.</p>
+                        <p></p>
                         <div style="display:flex; gap:1rem; flex-wrap:wrap; justify-content:center; margin-top:1rem;">
                             <div>
                                 <label style="font-weight:600; font-size:0.9rem; display:block; margin-bottom:0.3rem;">Term</label>
